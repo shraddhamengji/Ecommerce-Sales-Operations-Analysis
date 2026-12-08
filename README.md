@@ -4,7 +4,7 @@
 
 An end-to-end business analysis of 150 e-commerce orders (Jan–Jun 2026). The project measures sales performance, finds where the business loses revenue to cancellations, and ends with prioritised recommendations.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ---
 
