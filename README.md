@@ -26,7 +26,7 @@ An online retailer wants to know how well it is selling, which products and citi
 | Columns | Order ID, Order Date, Customer, City, Product, Category, Quantity, Sales, Status, Delivery Days, Payment Method |
 | Scope | 75 customers, 8 cities, 4 categories, 16 products, 4 payment methods |
 | Status values | Delivered, Shipped, Cancelled |
-| Type | Practice dataset (not real company data) |
+| Type | Synthetic dataset generated with AI (ChatGPT) for practice; not real company data |
 
 ## 3. Approach
 
